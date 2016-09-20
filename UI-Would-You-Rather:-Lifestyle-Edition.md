@@ -1,3 +1,10 @@
+##UI Would You Rather:Lifestyle Edition
+
+![Cake ](C:\Users\SophiaQin\Documents\Mechatronics\EventProject)
+![Morning Routine](http://imgur.com/X6h8msj)
+![Music](http://imgur.com/a/7NT9e)
+![Drinks](http://imgur.com/TSz0BCY)
+
 This is my code for my custom UI Would You Rather: Lifestyle Edition. 
 
 ```javascript
