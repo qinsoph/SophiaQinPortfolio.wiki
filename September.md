@@ -14,4 +14,7 @@ Today, I learned how to navigate through the PowerPlank code in the User Interfa
 Today, I continued working on my User Interface. I added a music slide, with buttons for either pop or indie music genres. I redefined some of the previous actions' names into bobaAction, sodaAction, and starbucksAction. I also finished my performance review. Ian taught me how to navigate through the custom UI for the RailTTUI, and I am now customizing it.
 
 #9/16/16
-Today, Ian continued helping me with RailTTUI for my custom UI. I continued reading in the MechUICommon library in github, and then I looked through the library scenes section. I navigated
+Today, Ian continued helping me with RailTTUI for my custom UI. I continued reading in the MechUICommon library in github, and then I looked through the library scenes section. I navigated through the MechUICommon library and learned more about the library scenes in place.
+
+#9/19/16
+Today, Mr. Tran helped me continue to navigate through the RailTTUI and he walked me through the different button settings and the difference between the custom UI and the one I had worked on before. I started copying some of the functions on a new file in order to gain muscle memory with the new functions. 
