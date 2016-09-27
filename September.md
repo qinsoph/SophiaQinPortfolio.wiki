@@ -18,3 +18,12 @@ Today, Ian continued helping me with RailTTUI for my custom UI. I continued read
 
 #9/19/16
 Today, Mr. Tran helped me continue to navigate through the RailTTUI and he walked me through the different button settings and the difference between the custom UI and the one I had worked on before. I started copying some of the functions on a new file in order to gain muscle memory with the new functions. 
+
+#9/20/16
+Today, I continued working with navigating through the custom UI, all of the button functions and new libraries in the MechUI repository. 
+
+#9/23/16
+Today, I connected the Motion Machine to the arduino board and checked my code to ensure that my motion machine code works. I started to change the UI button names and functions to match the Motion Machine events and functions. 
+
+#9/26/16
+Today, I encountered a problem with my .cpp file for the Motion Machine UI. Mr. Stewart and Will helped me, and we figured out that a semi-colon was missing, and I had to rename ControlPanel to MotionMachine. Then, we tried to figure out the next problem, as my homingStep function wasn't working, so I am continuing to work on it.  
