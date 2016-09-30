@@ -27,3 +27,12 @@ Today, I connected the Motion Machine to the arduino board and checked my code t
 
 #9/26/16
 Today, I encountered a problem with my .cpp file for the Motion Machine UI. Mr. Stewart and Will helped me, and we figured out that a semi-colon was missing, and I had to rename ControlPanel to MotionMachine. Then, we tried to figure out the next problem, as my homingStep function wasn't working, so I am continuing to work on it.  
+
+#9/27/16
+Today, Mr. Tran helped me implement the slider functions on my MotionMachine UI. I designed them in two ways: one changes the slider immediately after choosing the value, while the other changes the slider after you press a button named Move Slider. 
+
+#9/28/16
+Today, I finished programming all of my Robot Arm hardware code into my Custom UI. I also was able to create a dial for the number of rotations, and 
+
+#9/30/16
+Today, I finished implementing 
