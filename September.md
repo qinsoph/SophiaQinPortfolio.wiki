@@ -32,7 +32,8 @@ Today, I encountered a problem with my .cpp file for the Motion Machine UI. Mr. 
 Today, Mr. Tran helped me implement the slider functions on my MotionMachine UI. I designed them in two ways: one changes the slider immediately after choosing the value, while the other changes the slider after you press a button named Move Slider. 
 
 #9/28/16
-Today, I finished programming all of my Robot Arm hardware code into my Custom UI. I also was able to create a dial for the number of rotations, and regenerated gen in order to update my states file. I also went into the MechUICommon repository and 
+Today, I finished programming all of my Robot Arm hardware code into my Custom UI. I also was able to create a dial for the number of rotations, and regenerated gen in order to update my states file. I also went into the MechUICommon repository and started reading about the admin button. 
 
 #9/30/16
-Today, I finished implementing my 
+Today, I finished implementing my dial for the Robot Arm, and updated my .comm file accordingly. I also started working on  
+my demo button code. 
