@@ -2,4 +2,13 @@
 Today, I finished working on my demo button and tested it out. I started working on coding my admin buttons and went into the repository and read on how to implement them. 
 
 ##10/4/16
-Today, I finished creating my admin button and tested it out on my custom UI. I also started filming a video on how to get to my custom UI from cmd for my portfolio. 
+Today, I finished creating my admin button and tested it out on my custom UI. I also started filming a video on how to get to my custom UI from cmd for my portfolio.
+
+##10/5/16-10/7/16
+Today, I finished implementing my loading scene for the demo button on both my motion machine and robot arm UI. I read on the MechUICommon on how to implement it, and to write the correct function for the loading scene. 
+ 
+##10/10/16
+Today, I created my info button for my custom UI scene and downloaded the Console 10 folder to implement the info button. 
+ 
+##10/11/16
+Today, I finished pulling both motion machine and robot arm images from SolidWorks. I hid all of the sketch lines from the SolidWorks assembly and implemented both images into my menu scene as buttons. I started getting familiar with Console 13, the console that Allyse, Anna and I will be programming. 
