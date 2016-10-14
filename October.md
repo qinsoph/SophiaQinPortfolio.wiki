@@ -11,4 +11,4 @@ Today, I finished implementing my loading scene for the demo button on both my m
 Today, I created my info button for my custom UI scene and downloaded the Console 10 folder to implement the info button. 
  
 ##10/11/16
-Today, I finished pulling both motion machine and robot arm images from SolidWorks. I hid all of the sketch lines from the SolidWorks assembly and implemented both images into my menu scene as buttons. I started getting familiar with Console 13, the console that Allyse, Anna and I will be programming. 
+Today, I finished pulling both motion machine and robot arm images from SolidWorks. I hid all of the sketch lines from the SolidWorks assembly and implemented both images into my menu scene as buttons. First, I logged into the dpea-server-3 on SolidWorks, and the username Programmers 2017. I started getting familiar with Console 13, the console that Allyse, Anna and I will be programming. 
