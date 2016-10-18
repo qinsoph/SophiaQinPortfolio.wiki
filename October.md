@@ -14,7 +14,7 @@ Today, I created my info button for my custom UI scene and downloaded the Consol
 Today, I finished pulling both motion machine and robot arm images from SolidWorks. I hid all of the sketch lines from the SolidWorks assembly and implemented both images into my menu scene as buttons. First, I logged into the dpea-server-3 on SolidWorks, and the username Programmers 2017. I started getting familiar with Console 13, the console that Allyse, Anna and I will be programming. 
 
 ##10/12/16-10/14/16
-Today, 
+Today, I have been working to familiarize myself with
 
 ##10/17/16
 Today, Allyse, Anna, and I continued working on the Console 13. We encountered errors in which the tablet couldn't detect the ports. 
