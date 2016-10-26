@@ -17,4 +17,10 @@ Today, I finished pulling both motion machine and robot arm images from SolidWor
 Today, I have been working to familiarize myself with
 
 ##10/17/16
-Today, Allyse, Anna, and I continued working on the Console 13. We encountered errors in which the tablet couldn't detect the ports. 
+Today, Allyse, Anna, and I continued working on the Console 13. We encountered errors in which the tablet couldn't detect the ports, so Mr. Stewart helped us to get a new tablet. 
+
+##10/18/16-10/21/16
+Over the past couple of days, I have focused on coding Console 13, primarily in the hardware area. Anna led me through the code she had written for the Custom UI for Console 13, and I started getting familiar with that code. 
+
+##10/24/16
+Today, Allyse, Anna, and I continued working on the Console 13. We experienced an error on the first SpinnyLifter, as one of the spinnylifters ran into another, and made a screeching sound. We got help and determined that it was a hardware issue as a part on the back of the console was loose and we re-tightened it and moved it so that both spinnylifters were not touching again. 
